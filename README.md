@@ -1,4 +1,4 @@
-# Hi, I'm Devin
+# About
 
 Computer science student at North Carolina A&T (graduating spring 2028), starting in security operations (SecOps) with the goal of becoming a security engineer. I'm also interested in network security.
 
