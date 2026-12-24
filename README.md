@@ -3,7 +3,7 @@
 Computer science student at North Carolina A&T (graduating spring 2028), focused on threat detection and network security.
 
 **Projects**
-- [Security portfolio](https://github.com/Devham519h/security-portfolio): Azure threat detection and a student SOC proposal
+- [Security portfolio](https://github.com/Devham519h/security-portfolio): hands-on SecOps projects, including cloud threat detection in Azure and a plan for a student-run SOC
 - [Memory allocator](https://github.com/Devham519h/memory-allocator): custom `malloc`, `free` and `realloc` in C++
 - [Tutoring database](https://github.com/Devham519h/tutoring-database): MySQL schema, sample data and queries (team project)
 
