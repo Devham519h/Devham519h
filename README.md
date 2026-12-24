@@ -16,4 +16,4 @@ I run [@devgoescyber](https://www.instagram.com/devgoescyber) on Instagram, wher
 
 **Certifications:** Microsoft Azure Fundamentals, Google Cybersecurity Professional
 
-**Languages:** Python, C++, Java, JavaScript, SQL
+**Languages:** Python, C++, Java, SQL, JavaScript
