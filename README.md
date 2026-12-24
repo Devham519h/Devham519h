@@ -1,6 +1,6 @@
 # Hi, I'm Devin
 
-Computer science student at North Carolina A&T (graduating spring 2028), focused on threat detection and network security.
+Computer science student at North Carolina A&T (graduating spring 2028), starting in security operations (SecOps) with the goal of becoming a security engineer. I'm especially interested in network security.
 
 **Projects**
 - [Security portfolio](https://github.com/Devham519h/security-portfolio): hands-on SecOps projects, including a SOC incident investigation, Azure threat detection and a plan for a student-run SOC
